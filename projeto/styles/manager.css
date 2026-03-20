@@ -1,0 +1,75 @@
+html {
+    overflow-x: hidden;
+}
+
+main button {
+    background-color: rgba(127, 255, 212, 0.426)!important;
+    border: none;
+    color: black!important;
+}
+
+main button:hover {
+    background-color: #198754!important;
+    color: white!important;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+main .container {
+    background-color: rgba(212, 212, 212, 0.682);
+    padding: 20px;
+    border-radius: 5px;
+}
+
+@media (min-width: 992px) { 
+    main {
+        height: 85vh;
+        margin-bottom: 10vh;
+    }
+
+    .h-auto {
+        height: 100%!important;
+    }
+}
+
+@media (max-width: 991.99px){
+    .h-auto {
+        height: 60vh!important;
+    }
+}
+
+#popupConfirmacao{
+    display:none; 
+    position:fixed; 
+    top:0; 
+    left:0; 
+    width:100vw; 
+    height:100vh; 
+    background-color: rgba(0,0,0,0.5); 
+    z-index:1000; 
+    justify-content:center; 
+    align-items:center;
+}
+
+#popupInfo {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0,0,0,0.5);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #popupInfo div div {
+    max-width: 500px;
+    overflow-y: auto;
+    max-height: 80vh;
+  }
+  
+  #conteudoInfoViagem {
+    text-align: left;
+    padding: 10px;
+  }

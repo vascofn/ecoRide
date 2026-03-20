@@ -1,0 +1,112 @@
+main {
+    margin-top: 7vh;
+}
+
+a {
+    text-decoration: none!important;
+    color: black;
+}
+
+.card-viagem + .btn-editar-viagem {
+    margin-left: auto;
+    display: block;
+    width: fit-content;
+}
+
+#login, #registo, #update, #registoViagem {
+    width: 85%;
+    margin: auto;
+    margin-bottom: 100px!important;
+    border: 1px black solid;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    max-height: 80vh;
+}
+
+#login, #update {
+    max-height: 60vh!important;
+}
+
+.divForm, .divFormAlt {
+    width: 90%;
+    padding: 3vh 0 3vh 2vw;
+}
+
+#registo .imagem-form, #registoViagem .imagem-form {
+    width: 100%;
+    max-height: 79.8vh;
+    float: right;
+}
+
+#update .imagem-form, #login .imagem-form {
+    width: 100%;
+    max-height: 59.8vh;
+    float: right;
+    right: 0;
+}
+
+#update .imagem-form img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    object-position: bottom;
+    float: right;
+}
+
+.imagem-form img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: bottom;
+    float: right;
+}
+
+.custom-file-upload {
+    position: relative;
+    overflow: hidden;
+    display: inline-block;
+    width: 100%;
+}
+
+.custom-file-upload input[type="file"] {
+    position: absolute;
+    left: 0;
+    top: 0;
+    opacity: 0;
+    cursor: pointer;
+    width: 100%;
+    height: 100%;
+}
+
+.custom-file-label {
+    display: inline-block;
+    padding: 1vh 1vw;
+    border-radius: 6px;
+    background-color: #555;
+    color: white;
+    cursor: pointer;
+    text-align: center;
+    width: 100%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.file-name {
+    font-style: italic;
+    color: #555;
+}
+
+#goToLogin, #goToSignin {
+    margin-top: 1vh;
+}
+
+#goToLogin>a, #goToSignin>a {
+    color: #198754;
+}
+
+#goToLogin>a:hover, #goToSignin>a:hover {
+    color: #198754ca;
+}
+
+#Condutor, #Passageiro, #submitRegisto {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}

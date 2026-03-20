@@ -1,0 +1,27 @@
+#searchArea i {
+    width: 20px;
+    height: 20px;
+}
+
+#precoRange {
+    margin: 10px 0 20px 0;
+}
+
+.noUi-connect {
+    background: #198754;
+}
+
+.noUi-handle {
+    width: 25px!important;
+    height: 25px!important;
+    border: 2px solid #388E3C !important;
+    cursor: pointer!important;
+}
+
+.card-viagem {
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+}
